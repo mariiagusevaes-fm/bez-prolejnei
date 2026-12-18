@@ -288,7 +288,7 @@ nav.site-nav .wrap{display:flex; align-items:center; justify-content:space-betwe
 .sc-fat{fill:#F0E2C4;}
 .sc-muscle{fill:#A8584C;}
 .sc-bone{fill:#F4F1EA; stroke:var(--ink-soft); stroke-width:1;}
-.sc-damage{fill:var(--danger); opacity:.88;}
+.sc-damage{fill:#E0433A; stroke:#B82E26; stroke-width:1; opacity:.92;}
 .sc-label{font-family:'Hanken Grotesk',sans-serif; font-size:9.5px; fill:var(--ink-soft);}
 
 /* ---- positioning angle diagram ---- */
