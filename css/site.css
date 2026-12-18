@@ -342,3 +342,9 @@ footer.site-footer{padding:52px 0 70px; color:var(--ink-soft); font-size:13.5px;
 .footer-grid .current{opacity:.45; cursor:default;}
 @media(hover:hover){.footer-grid a:hover{color:var(--ink);}}
 .footer-legal{font-size:12.5px; line-height:1.6; border-top:1px solid var(--line); padding-top:24px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:14px;}
+
+/* Калиброванные подсказки "что это значит" по стадиям пролежней */
+.stage-action{margin-top:12px; padding:10px 14px; border-radius:10px; border-left:3px solid var(--sage); background:rgba(126,139,110,.08); font-size:14.5px; line-height:1.5;}
+.stage-action a{color:inherit; text-decoration:underline; text-underline-offset:2px;}
+.stage-action--care{border-left-color:var(--accent); background:rgba(201,130,62,.09);}
+.stage-action--urgent{border-left-color:var(--danger); background:rgba(168,67,47,.08);}
